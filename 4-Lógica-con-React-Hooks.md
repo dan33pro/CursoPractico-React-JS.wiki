@@ -1,5 +1,3 @@
-## Lógica con React Hooks
-
 ### React useState and Toggle menú
 
 Vamos a usar `Hooks` para agregar o quitar los menus de mobilie 
